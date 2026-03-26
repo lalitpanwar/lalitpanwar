@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on scalable full-stack applications using React, Next.js & Laravel  <br>👯 I’m looking to collaborate on modern web apps, SaaS products & AI-integrated projects  <br>🤝 I’m looking for help with advanced system design & production-level architecture  <br>🌱 I’m currently learning advanced backend engineering, clean architecture & AI integration  <br>💬 Ask me about React, Next.js, MongoDB, Prisma, Zod, Laravel & Python  <br>⚡ Fun fact: I blend development + SEO thinking to build apps that not only work — but grow 🚀
+🔭 I’m currently working on scalable full-stack applications using React, Next.js & Laravel  <br>👯 I’m looking to collaborate on modern web apps, SaaS products & AI-integrated projects  <br>🌱 I’m currently learning advanced backend engineering, clean architecture & AI integration  <br>💬 Ask me about React, Next.js, MongoDB, Prisma, Zod, Laravel & Python  <br>⚡ Fun fact: I blend development + SEO thinking to build apps that not only work — but grow 🚀
 
 
 ## 🌐 Socials:
